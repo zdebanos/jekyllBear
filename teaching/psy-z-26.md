@@ -22,3 +22,9 @@ exported variables. [Slides](../../assets/PSY-Sem2.pdf)
 [Exercise 3](../../assets/psy2-assets/reseni3.sh)
 
 [Exercise 4](../../assets/psy2-assets/reseni4.sh)
+
+## Lab11 Examples
+Integers in binary, two's complement. [Slides](../../assets/PSY-Sem11.pdf)
+
+## Lab12 Examples
+Two's complement, binary operations in C, fixed point real numbers, IEEE754. [Slides](../../assets/PSY-Sem12.pdf)
